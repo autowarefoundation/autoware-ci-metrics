@@ -3,6 +3,10 @@
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/816575288"
   },
+  "sha256:0091917a39578cbaa946067e7e17164f2edc690b52c49fc8f0709b08e9e60161": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723846987"
+  },
   "sha256:00924bf475f4d18aa95af04e6b52551315aa2e1532f686072f8a12919d8f0711": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/839895677"
@@ -143,9 +147,17 @@
     "checked_at": "2026-12-08T11:44:40.409997+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1713225114"
   },
+  "sha256:128011665244f684b34778d588dd5c30d674c3f056e837c32abaad914013e7ec": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723797268"
+  },
   "sha256:131a9ac843e849aae83094ada7306ccbe58d2a66df196cd1774679ce8cd81296": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/869686140"
+  },
+  "sha256:132707d39b2bc1c86dac0a350be9fb0d5c5283158a893fb50c9589b3e8264f67": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723856047"
   },
   "sha256:13c35990bbe3c5a0388b1cbba0a06f649dd4c5478c5bef0f35f15e39678d5a0c": {
     "checked_at": "2026-09-10T01:20:24.383126+00:00",
@@ -226,6 +238,10 @@
   "sha256:2076b25199d22f9b7b6926e02ddbf6e8e9ce190d21af570cfce7e960c75ac166": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/905322820"
+  },
+  "sha256:20d15e9b01cbc3361c394a550e2ae95a6d870cd9796878cfec8fc744404cbc25": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723608646"
   },
   "sha256:21502489121d8ef5fac051f053d5bbe96241432feae75daf3f46de5e0f3b8874": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
@@ -402,6 +418,10 @@
   "sha256:4a35304b7dc05a175514669dabe1c0b6218d1eb7caa40913a52062ed9ba1939a": {
     "checked_at": "2026-10-21T07:19:47.406345+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1417280815"
+  },
+  "sha256:4abaec12dcddc8e9ac7ff3b7c03aa85f714060d3826ab2d77ee01ef427e41761": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723690746"
   },
   "sha256:4b0acbb507e0cff12bafebab780e3c00d7a597745cc7cbba8199444e31788d62": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
@@ -750,6 +770,10 @@
   "sha256:8c47fae76dfe4760f09bdb246b5c91daccd84ce4217ea680bec4f9baf6eec09b": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/823899199"
+  },
+  "sha256:8c4aba04cd6147e22796746b783356e516fe63f8d6132ecd49d39717a984677a": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723691761"
   },
   "sha256:8c6eb57deae4d6d88ec5af92ac16272f218adcd80ed79a47f6b1b4fd422df1e7": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
@@ -1295,6 +1319,10 @@
     "checked_at": "2026-11-08T09:23:12.607221+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1522475145"
   },
+  "sha256:f236d0da21f684168af176291078d1b2c05e319804570da82b86857dbf230d0b": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723545067"
+  },
   "sha256:f3bb28ba7b0bffaf8d0132d9a46042277b34ff1e431fd88725f864f6919fa1d1": {
     "checked_at": "2026-11-01T11:58:12.237758+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1480896164"
@@ -1334,6 +1362,10 @@
   "sha256:f8a1c9364d9ea4e3355e94696cbe343bab7665c3725f1ff81c7f3bbeadf504a0": {
     "checked_at": "2026-09-10T00:30:14.386781+00:00",
     "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/879129356"
+  },
+  "sha256:fa940af38687b3ea40d58371348b07b001c43ba938b6d7d7880c952c36ca1375": {
+    "checked_at": "2026-12-09T23:14:16.042287+00:00",
+    "html_url": "https://github.com/orgs/autowarefoundation/packages/container/autoware/1723672076"
   },
   "sha256:fb0d02cfe05ee3cb0cc4754c0f45af1d9825b03397f27b5f688cf2ae9f7ecc83": {
     "checked_at": "2026-11-03T08:30:13.301312+00:00",
