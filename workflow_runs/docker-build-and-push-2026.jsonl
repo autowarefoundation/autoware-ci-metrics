@@ -248,3 +248,7 @@
 {"run_id": 48074030936, "created_at": "2026-12-08T13:47:41+00:00", "duration": 7544.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/48074030936"}
 {"run_id": 48138001858, "created_at": "2026-12-08T19:05:53+00:00", "duration": 12.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/48138001858"}
 {"run_id": 48313930165, "created_at": "2026-12-09T13:35:11+00:00", "duration": 9.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/48313930165"}
+{"run_id": 49256712617, "created_at": "2026-12-14T09:40:40+00:00", "duration": 21786.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/49256712617"}
+{"run_id": 49256790322, "created_at": "2026-12-14T09:41:05+00:00", "duration": 15332.0, "jobs": {}, "conclusion": "cancelled", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/49256790322"}
+{"run_id": 49302757410, "created_at": "2026-12-14T13:56:36+00:00", "duration": 3403.0, "jobs": {}, "conclusion": "cancelled", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/49302757410"}
+{"run_id": 49314472078, "created_at": "2026-12-14T14:53:17+00:00", "duration": 12968.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/49314472078"}
