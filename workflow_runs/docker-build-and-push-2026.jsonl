@@ -265,3 +265,4 @@
 {"run_id": 50896945795, "created_at": "2026-12-21T20:55:04+00:00", "duration": 9253.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/50896945795"}
 {"run_id": 51033704413, "created_at": "2026-12-22T10:25:57+00:00", "duration": 6903.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/51033704413"}
 {"run_id": 51033843765, "created_at": "2026-12-22T10:26:40+00:00", "duration": 19399.0, "jobs": {}, "conclusion": "success", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/51033843765"}
+{"run_id": 51288541813, "created_at": "2026-12-23T08:38:01+00:00", "duration": 41.0, "jobs": {}, "conclusion": "cancelled", "html_url": "https://github.com/autowarefoundation/autoware/actions/runs/51288541813"}
